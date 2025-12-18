@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Resto Élégance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-amber-900 font-serif">Resto Élégance</a>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-amber-700 font-medium transition border-b-2 border-amber-700 pb-1">Contact</a>
+            </div>
+            
+            <a href="contact.html#reservation" class="hidden md:block bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition shadow-md">
+                Réserver
+            </a>
+            
+            <button id="mobile-menu-button" class="md:hidden text-gray-800 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <div class="flex flex-col space-y-4 px-6 py-6">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-amber-700 font-medium transition">Contact</a>
+                <a href="contact.html#reservation" class="bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition text-center">
+                    Réserver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Contact -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 bg-gray-900">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1174&q=80')] bg-cover bg-center opacity-30"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl md:text-6xl font-serif font-bold text-white mb-6">Contactez-nous</h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">Notre équipe est à votre écoute pour répondre à toutes vos questions et organiser votre expérience.</p>
+        </div>
+    </section>
+
+    <!-- Informations de contact -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+                <!-- Adresse -->
+                <div class="text-center p-8 rounded-2xl bg-gray-50 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-map-marker-alt text-amber-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Notre Adresse</h3>
+                    <p class="text-gray-700 mb-2">12, Avenue xxxxxx, Gombe </p>
+                    <p class="text-gray-700">kinshasa, RDC</p>
+                </div>
+                
+                <!-- Téléphone -->
+                <div class="text-center p-8 rounded-2xl bg-gray-50 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-phone text-amber-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Téléphone</h3>
+                    <p class="text-gray-700 mb-2">+243 000000000</p>
+                    <p class="text-gray-700">Lun-Dim: 9h-23h</p>
+                </div>
+                
+                <!-- Email -->
+                <div class="text-center p-8 rounded-2xl bg-gray-50 shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-envelope text-amber-700 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Email</h3>
+                    <p class="text-gray-700 mb-2">contact@resto-elegance.com</p>
+                    <p class="text-gray-700">Réservations: reservations@resto-elegance.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire de contact et carte -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <!-- Formulaire de contact -->
+                <div>
+                    <h2 class="text-3xl font-serif font-bold text-gray-900 mb-6">Envoyez-nous un message</h2>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="firstname" class="block text-gray-700 mb-2">Prénom *</label>
+                                <input type="text" id="firstname" name="firstname" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="lastname" class="block text-gray-700 mb-2">Nom *</label>
+                                <input type="text" id="lastname" name="lastname" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">Email *</label>
+                            <input type="email" id="email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-gray-700 mb-2">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-gray-700 mb-2">Sujet *</label>
+                            <select id="subject" name="subject" required 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="reservation">Réservation restaurant</option>
+                                <option value="event">Événement privé</option>
+                                <option value="catering">Service traiteur</option>
+                                <option value="info">Demande d'information</option>
+                                <option value="other">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Message *</label>
+                            <textarea id="message" name="message" rows="5" required 
+                                      class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-amber-700 text-white px-8 py-4 rounded-lg hover:bg-amber-800 transition text-lg font-medium shadow-md">
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- Carte et informations -->
+                <div>
+                    <h2 class="text-3xl font-serif font-bold text-gray-900 mb-6">Trouvez-nous</h2>
+                    
+                    <!-- Carte interactive (simulée) -->
+                    <div class="bg-gray-200 rounded-xl overflow-hidden h-80 mb-8 shadow-lg">
+                        <div class="w-full h-full flex items-center justify-center bg-gray-300">
+                            <div class="text-center">
+                                <i class="fas fa-map-marked-alt text-4xl text-gray-600 mb-4"></i>
+                                <p class="text-gray-700 font-medium">Carte interactive</p>
+                                <p class="text-gray-600">12 Avenue des Champs-Élysées, Paris</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Horaires -->
+                    <div class="bg-white p-8 rounded-2xl shadow-lg">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-6">Horaires d'ouverture</h3>
+                        <div class="space-y-4">
+                            <div class="flex justify-between pb-3 border-b border-gray-200">
+                                <span class="font-medium text-gray-800">Lundi - Jeudi</span>
+                                <span class="text-gray-700">12h - 14h30 / 19h - 22h30</span>
+                            </div>
+                            <div class="flex justify-between pb-3 border-b border-gray-200">
+                                <span class="font-medium text-gray-800">Vendredi</span>
+                                <span class="text-gray-700">12h - 14h30 / 19h - 23h</span>
+                            </div>
+                            <div class="flex justify-between pb-3 border-b border-gray-200">
+                                <span class="font-medium text-gray-800">Samedi</span>
+                                <span class="text-gray-700">19h - 23h</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="font-medium text-gray-800">Dimanche</span>
+                                <span class="text-gray-700">Fermé</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-8 border-t border-gray-200">
+                            <p class="text-gray-700 mb-4">Pour les réservations de groupe (plus de 8 personnes) ou les événements privés, veuillez nous contacter au moins 48h à l'avance.</p>
+                            <a href="tel:0123456789" class="inline-flex items-center text-amber-700 font-medium hover:text-amber-800 transition">
+                                <i class="fas fa-phone mr-3"></i>
+                                Appeler pour les réservations de groupe
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Réservation -->
+    <section id="reservation" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Réservez votre table</h2>
+                    <p class="text-gray-700 text-lg max-w-2xl mx-auto">Réservez votre table en ligne ou par téléphone pour garantir votre place dans notre restaurant.</p>
+                </div>
+                
+                <form id="reservation-form" class="bg-gray-50 rounded-2xl p-8 shadow-lg">
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div>
+                            <label for="reservation-name" class="block text-gray-700 mb-2">Nom complet *</label>
+                            <input type="text" id="reservation-name" name="name" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="reservation-email" class="block text-gray-700 mb-2">Email *</label>
+                            <input type="email" id="reservation-email" name="email" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="reservation-date" class="block text-gray-700 mb-2">Date *</label>
+                            <input type="date" id="reservation-date" name="date" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label for="reservation-time" class="block text-gray-700 mb-2">Heure *</label>
+                            <select id="reservation-time" name="time" required 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                                <option value="">Sélectionnez une heure</option>
+                                <option value="12:00">12:00</option>
+                                <option value="12:30">12:30</option>
+                                <option value="13:00">13:00</option>
+                                <option value="13:30">13:30</option>
+                                <option value="19:00">19:00</option>
+                                <option value="19:30">19:30</option>
+                                <option value="20:00">20:00</option>
+                                <option value="20:30">20:30</option>
+                                <option value="21:00">21:00</option>
+                                <option value="21:30">21:30</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="reservation-guests" class="block text-gray-700 mb-2">Nombre de personnes *</label>
+                            <select id="reservation-guests" name="guests" required 
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                                <option value="">Sélectionnez</option>
+                                <option value="1">1 personne</option>
+                                <option value="2">2 personnes</option>
+                                <option value="3">3 personnes</option>
+                                <option value="4">4 personnes</option>
+                                <option value="5">5 personnes</option>
+                                <option value="6">6 personnes</option>
+                                <option value="7">7 personnes</option>
+                                <option value="8">8 personnes</option>
+                                <option value="9">9 personnes</option>
+                                <option value="10+">10+ personnes</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="reservation-phone" class="block text-gray-700 mb-2">Téléphone *</label>
+                            <input type="tel" id="reservation-phone" name="phone" required 
+                                   class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <label for="reservation-notes" class="block text-gray-700 mb-2">Notes spéciales (allergies, anniversaire, etc.)</label>
+                        <textarea id="reservation-notes" name="notes" rows="3" 
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-amber-700 text-white px-8 py-4 rounded-lg hover:bg-amber-800 transition text-lg font-medium shadow-md">
+                        Confirmer la réservation
+                    </button>
+                    
+                    <p class="text-gray-600 text-sm mt-4 text-center">* Vous recevrez une confirmation par email dans les 24 heures.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Questions fréquentes</h2>
+                
+                <div class="space-y-6">
+                    <!-- Question 1 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <span class="text-xl font-medium text-gray-900">Quelle est votre politique d'annulation ?</span>
+                            <i class="fas fa-chevron-down text-amber-700"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 border-t border-gray-200">
+                            <p class="text-gray-700">Les annulations sont acceptées sans frais jusqu'à 24 heures avant l'heure de réservation. Pour les annulations dans les 24 heures, des frais de 50% du prix du menu pourraient être appliqués. Pour les groupes de 8 personnes ou plus, une préautorisation de carte de crédit est requise.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 2 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <span class="text-xl font-medium text-gray-900">Proposez-vous des options végétariennes/véganes ?</span>
+                            <i class="fas fa-chevron-down text-amber-700"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 border-t border-gray-200">
+                            <p class="text-gray-700">Oui, nous proposons plusieurs options végétariennes et véganes sur notre menu. Notre chef peut également préparer des plats sur mesure pour répondre à vos préférences alimentaires. Veuillez nous informer de vos besoins lors de la réservation.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 3 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <span class="text-xl font-medium text-gray-900">Avez-vous un dress code ?</span>
+                            <i class="fas fa-chevron-down text-amber-700"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 border-t border-gray-200">
+                            <p class="text-gray-700">Nous recommandons une tenue chic décontractée. Les hommes sont invités à porter une veste (non obligatoire). Les t-shirts, shorts et tongs ne sont pas acceptés dans la salle principale du restaurant.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 4 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <button class="faq-question w-full text-left p-6 flex justify-between items-center hover:bg-gray-50 transition">
+                            <span class="text-xl font-medium text-gray-900">Pouvez-vous accueillir des événements privés ?</span>
+                            <i class="fas fa-chevron-down text-amber-700"></i>
+                        </button>
+                        <div class="faq-answer hidden p-6 border-t border-gray-200">
+                            <p class="text-gray-700">Absolument ! Nous disposons de deux salles privatisables pouvant accueillir jusqu'à 50 et 100 personnes respectivement. Consultez notre page <a href="evenements.html" class="text-amber-700 hover:text-amber-800 font-medium">Événements</a> pour plus d'informations ou contactez notre équipe événementielle.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6">Resto Élégance</h3>
+                    <p class="text-gray-400 mb-6">
+                        L'excellence gastronomique au cœur de Kinshasa depuis 2000.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Liens Rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-400 transition">Accueil</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-amber-400 transition">Menu</a></li>
+                        <li><a href="evenements.html" class="text-gray-400 hover:text-amber-400 transition">Événements</a></li>
+                        <li><a href="traiteur.html" class="text-gray-400 hover:text-amber-400 transition">Service Traiteur</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-400 transition">À propos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Horaires</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between">
+                            <span>Lun - Jeu</span>
+                            <span>12h - 14h30 / 19h - 22h30</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Vendredi</span>
+                            <span>12h - 14h30 / 19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Samedi</span>
+                            <span>19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-amber-400 mr-3 mt-1"></i>
+                            <span>12, Avenue xxxxxx, Gombe, kinshasa, RDC</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-amber-400 mr-3"></i>
+                            <span>+243 000000000</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-amber-400 mr-3"></i>
+                            <span>contact@resto-elegance.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 Resto Élégance. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Script spécifique à la page contact
+        document.addEventListener('DOMContentLoaded', function() {
+            // Gestion des FAQ
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    // Basculer l'affichage de la réponse
+                    answer.classList.toggle('hidden');
+                    
+                    // Changer l'icône
+                    if (answer.classList.contains('hidden')) {
+                        icon.classList.remove('fa-chevron-up');
+                        icon.classList.add('fa-chevron-down');
+                    } else {
+                        icon.classList.remove('fa-chevron-down');
+                        icon.classList.add('fa-chevron-up');
+                    }
+                    
+                    // Fermer les autres FAQ
+                    faqQuestions.forEach(otherQuestion => {
+                        if (otherQuestion !== this) {
+                            const otherAnswer = otherQuestion.nextElementSibling;
+                            const otherIcon = otherQuestion.querySelector('i');
+                            otherAnswer.classList.add('hidden');
+                            otherIcon.classList.remove('fa-chevron-up');
+                            otherIcon.classList.add('fa-chevron-down');
+                        }
+                    });
+                });
+            });
+            
+            // Gestion du formulaire de contact
+            const contactForm = document.getElementById('contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Récupérer les données du formulaire
+                    const formData = new FormData(this);
+                    const data = Object.fromEntries(formData);
+                    
+                    // Simuler l'envoi
+                    console.log('Message de contact soumis:', data);
+                    
+                    // Afficher un message de confirmation
+                    const successMessage = document.createElement('div');
+                    successMessage.className = 'bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mt-4';
+                    successMessage.innerHTML = `
+                        <strong>Message envoyé !</strong>
+                        <p class="text-sm mt-1">Nous avons bien reçu votre message et vous répondrons dans les plus brefs délais.</p>
+                    `;
+                    
+                    // Ajouter le message après le formulaire
+                    contactForm.parentNode.insertBefore(successMessage, contactForm.nextSibling);
+                    
+                    // Réinitialiser le formulaire
+                    contactForm.reset();
+                    
+                    // Supprimer le message après 5 secondes
+                    setTimeout(() => {
+                        successMessage.remove();
+                    }, 5000);
+                });
+            }
+            
+            // Initialiser la date minimale pour la réservation (demain)
+            const reservationDateInput = document.getElementById('reservation-date');
+            if (reservationDateInput) {
+                const today = new Date();
+                const tomorrow = new Date(today);
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                
+                // Formater la date pour l'input (YYYY-MM-DD)
+                const formattedDate = tomorrow.toISOString().split('T')[0];
+                reservationDateInput.min = formattedDate;
+                
+                // Définir une date par défaut (demain)
+                if (!reservationDateInput.value) {
+                    reservationDateInput.value = formattedDate;
+                }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Traiteur | Resto Élégance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-amber-900 font-serif">Resto Élégance</a>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-amber-700 font-medium transition border-b-2 border-amber-700 pb-1">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+            </div>
+            
+            <a href="contact.html#reservation" class="hidden md:block bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition shadow-md">
+                Réserver
+            </a>
+            
+            <button id="mobile-menu-button" class="md:hidden text-gray-800 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <div class="flex flex-col space-y-4 px-6 py-6">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+                <a href="contact.html#reservation" class="bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition text-center">
+                    Réserver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Traiteur -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 bg-gray-900">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')] bg-cover bg-center opacity-30"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl md:text-6xl font-serif font-bold text-white mb-6">Service Traiteur</h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">Apportez l'excellence de notre cuisine directement chez vous, pour toutes vos occasions spéciales.</p>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-6">L'Art de la Réception à Domicile</h2>
+                <p class="text-gray-700 text-lg mb-8">
+                    Notre service traiteur combine l'expertise de notre chef étoilé avec un service impeccable pour transformer vos événements en expériences culinaires mémorables. Que vous organisiez un dîner intime, une réception d'entreprise ou un mariage, nous créons des menus sur mesure qui impressionneront vos invités.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#catering-form" class="bg-amber-700 text-white px-8 py-3 rounded-full hover:bg-amber-800 transition font-medium">
+                        Demander un devis
+                    </a>
+                    <a href="menu.html" class="bg-transparent border-2 border-amber-700 text-amber-700 px-8 py-3 rounded-full hover:bg-amber-50 transition font-medium">
+                        Voir nos menus
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services traiteur -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Nos Services Traiteur</h2>
+            
+            <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Événements d'Affaires" class="w-full h-full object-cover zoom-hover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Événements d'Affaires</h3>
+                        <p class="text-gray-700 mb-6">Déjeuners d'affaires, réunions de conseil, lancements de produits et séminaires d'entreprise.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Buffets sur mesure</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Service de vaisselle et linge</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Équipe de service dédiée</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Réceptions Privées" class="w-full h-full object-cover zoom-hover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Réceptions Privées</h3>
+                        <p class="text-gray-700 mb-6">Anniversaires, fêtes de famille, dîners entre amis et célébrations intimes à domicile.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Menu personnalisé avec le chef</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Dressage des plats sur place</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Nettoyage complet après l'événement</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1172&q=80" 
+                             alt="Grandes Occasions" class="w-full h-full object-cover zoom-hover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Grandes Occasions</h3>
+                        <p class="text-gray-700 mb-6">Mariages, cocktails de grande envergure et événements institutionnels pour 50 à 500 personnes.</p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Stations de cuisine en direct</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Coordination événementielle complète</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-amber-600 mr-2 mt-1"></i>
+                                <span>Location d'équipements premium</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formules populaires -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Formules Populaires</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Formule 1 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-lg border border-gray-200 hover:border-amber-300 transition duration-300">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Formule Détente</h3>
+                        <div class="text-4xl font-bold text-amber-700">€45<span class="text-lg text-gray-600">/personne</span></div>
+                        <p class="text-gray-600 mt-2">Minimum 20 personnes</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>3 canapés et amuse-bouches sélectionnés</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>Buffet froid avec 5 entrées</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>2 plats chauds au choix</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>Assortiment de fromages et desserts</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-times text-gray-400 mr-3 mt-1"></i>
+                            <span class="text-gray-500">Service en salle non inclus</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="w-full bg-gray-200 text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition font-medium">
+                        Sélectionner cette formule
+                    </button>
+                </div>
+                
+                <!-- Formule 2 (mise en avant) -->
+                <div class="bg-gradient-to-r from-amber-700 to-amber-800 rounded-2xl p-8 shadow-xl transform md:-translate-y-4">
+                    <div class="text-center mb-8 text-white">
+                        <div class="inline-block bg-white text-amber-800 px-4 py-1 rounded-full text-sm font-bold mb-4">LA PLUS POPULAIRE</div>
+                        <h3 class="text-2xl font-serif font-bold mb-4">Formule Élégance</h3>
+                        <div class="text-4xl font-bold">€75<span class="text-lg text-amber-200">/personne</span></div>
+                        <p class="text-amber-200 mt-2">Minimum 15 personnes</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8 text-white">
+                        <li class="flex items-start">
+                            <i class="fas fa-check mr-3 mt-1"></i>
+                            <span>5 canapés et amuse-bouches premium</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check mr-3 mt-1"></i>
+                            <span>Buffet chaud et froid avec 8 entrées</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check mr-3 mt-1"></i>
+                            <span>4 plats principaux au choix</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check mr-3 mt-1"></i>
+                            <span>Station de découpe de viande sur place</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check mr-3 mt-1"></i>
+                            <span>Service en salle inclus (2 serveurs)</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="w-full bg-white text-amber-800 px-6 py-3 rounded-lg hover:bg-gray-100 transition font-medium shadow-md">
+                        Sélectionner cette formule
+                    </button>
+                </div>
+                
+                <!-- Formule 3 -->
+                <div class="bg-gray-50 rounded-2xl p-8 shadow-lg border border-gray-200 hover:border-amber-300 transition duration-300">
+                    <div class="text-center mb-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Formure Prestige</h3>
+                        <div class="text-4xl font-bold text-amber-700">€120<span class="text-lg text-gray-600">/personne</span></div>
+                        <p class="text-gray-600 mt-2">Minimum 10 personnes</p>
+                    </div>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>Menu sur mesure créé par notre chef</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>Station de sushi et fruits de mer</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>Service au guéridon</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>Accompagnement vinologique</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                            <span>Équipe de service complète</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="w-full bg-gray-200 text-gray-800 px-6 py-3 rounded-lg hover:bg-gray-300 transition font-medium">
+                        Sélectionner cette formule
+                    </button>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-gray-700">Toutes nos formules peuvent être personnalisées selon vos besoins spécifiques.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Zone de livraison -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Zone de Livraison</h2>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h3 class="text-2xl font-serif font-bold text-gray-900 mb-6">Nous livrons dans tout Paris</h3>
+                            <p class="text-gray-700 mb-6">
+                                Notre service traiteur couvre toute la région congolaise. Pour les événements en dehors de Kinshasa, des frais de déplacement supplémentaires peuvent s'appliquer.
+                            </p>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                                    <div>
+                                        <p class="font-medium text-gray-900">Paris intra-muros</p>
+                                        <p class="text-gray-600 text-sm">Livraison gratuite pour les commandes de plus de €500</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                                    <div>
+                                        <p class="font-medium text-gray-900">Petite Couronne</p>
+                                        <p class="text-gray-600 text-sm">Frais de livraison: €50-€100 selon la distance</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start">
+                                    <i class="fas fa-check text-amber-600 mr-3 mt-1"></i>
+                                    <div>
+                                        <p class="font-medium text-gray-900">Grande Couronne</p>
+                                        <p class="text-gray-600 text-sm">Devis personnalisé nécessaire</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="bg-gray-100 rounded-xl h-full flex items-center justify-center p-8">
+                                <div class="text-center">
+                                    <i class="fas fa-truck text-amber-700 text-5xl mb-6"></i>
+                                    <h4 class="text-xl font-bold text-gray-900 mb-4">Logistique Impeccable</h4>
+                                    <p class="text-gray-700">
+                                        Nous assurons la livraison, l'installation, le service et le nettoyage pour garantir une expérience sans souci.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie traiteur -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Nos Réalisations</h2>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-6xl mx-auto">
+                <div class="col-span-2">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                         alt="Traiteur 1" class="w-full h-64 object-cover rounded-lg shadow-md zoom-hover">
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1081&q=80" 
+                         alt="Traiteur 2" class="w-full h-64 object-cover rounded-lg shadow-md zoom-hover">
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1065&q=80" 
+                         alt="Traiteur 3" class="w-full h-64 object-cover rounded-lg shadow-md zoom-hover">
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                         alt="Traiteur 4" class="w-full h-64 object-cover rounded-lg shadow-md zoom-hover">
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1563379091339-03246963d9d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                         alt="Traiteur 5" class="w-full h-64 object-cover rounded-lg shadow-md zoom-hover">
+                </div>
+                <div class="col-span-2">
+                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                         alt="Traiteur 6" class="w-full h-64 object-cover rounded-lg shadow-md zoom-hover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaire de demande de devis -->
+    <section id="catering-form" class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-serif font-bold mb-6">Demandez un Devis Personnalisé</h2>
+                    <p class="text-gray-300 text-lg max-w-2xl mx-auto">Remplissez le formulaire ci-dessous et notre équipe traiteur vous contactera pour créer un menu sur mesure pour votre événement.</p>
+                </div>
+                
+                <form id="catering-request-form" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="catering-name" class="block text-gray-300 mb-2">Nom complet *</label>
+                            <input type="text" id="catering-name" name="name" required 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                        </div>
+                        
+                        <div>
+                            <label for="catering-email" class="block text-gray-300 mb-2">Email *</label>
+                            <input type="email" id="catering-email" name="email" required 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                        </div>
+                        
+                        <div>
+                            <label for="catering-phone" class="block text-gray-300 mb-2">Téléphone *</label>
+                            <input type="tel" id="catering-phone" name="phone" required 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                        </div>
+                        
+                        <div>
+                            <label for="catering-date" class="block text-gray-300 mb-2">Date de l'événement *</label>
+                            <input type="date" id="catering-date" name="date" required 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                        </div>
+                        
+                        <div>
+                            <label for="catering-type" class="block text-gray-300 mb-2">Type d'événement *</label>
+                            <select id="catering-type" name="event_type" required 
+                                    class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                                <option value="">Sélectionnez</option>
+                                <option value="business">Événement d'affaires</option>
+                                <option value="private">Réception privée</option>
+                                <option value="wedding">Mariage</option>
+                                <option value="other">Autre</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="catering-guests" class="block text-gray-300 mb-2">Nombre d'invités *</label>
+                            <input type="number" id="catering-guests" name="guests" min="10" max="1000" required 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                        </div>
+                        
+                        <div class="md:col-span-2">
+                            <label for="catering-location" class="block text-gray-300 mb-2">Lieu de l'événement *</label>
+                            <input type="text" id="catering-location" name="location" placeholder="Adresse complète" required 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-gray-300 mb-4">Type de service souhaité *</label>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div>
+                                <input type="checkbox" id="service-buffet" name="service_type[]" value="buffet" class="mr-2">
+                                <label for="service-buffet" class="text-gray-300">Buffet</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="service-plated" name="service_type[]" value="plated" class="mr-2">
+                                <label for="service-plated" class="text-gray-300">Assiette</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="service-cocktail" name="service_type[]" value="cocktail" class="mr-2">
+                                <label for="service-cocktail" class="text-gray-300">Cocktail</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" id="service-stations" name="service_type[]" value="stations" class="mr-2">
+                                <label for="service-stations" class="text-gray-300">Stations</label>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="catering-budget" class="block text-gray-300 mb-2">Budget approximatif par personne (facultatif)</label>
+                        <select id="catering-budget" name="budget" 
+                                class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white">
+                            <option value="">Sélectionnez une fourchette</option>
+                            <option value="30-50">€30-€50</option>
+                            <option value="50-80">€50-€80</option>
+                            <option value="80-120">€80-€120</option>
+                            <option value="120+">Plus de €120</option>
+                        </select>
+                    </div>
+                    
+                    <div>
+                        <label for="catering-message" class="block text-gray-300 mb-2">Informations supplémentaires (allergies, préférences, etc.)</label>
+                        <textarea id="catering-message" name="message" rows="4" 
+                                  class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent text-white"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-amber-700 text-white px-8 py-4 rounded-lg hover:bg-amber-800 transition text-lg font-medium shadow-md">
+                        Demander un devis
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6">Resto Élégance</h3>
+                    <p class="text-gray-400 mb-6">
+                        L'excellence gastronomique au cœur de Kinshasa depuis 2000.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Liens Rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-400 transition">Accueil</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-amber-400 transition">Menu</a></li>
+                        <li><a href="evenements.html" class="text-gray-400 hover:text-amber-400 transition">Événements</a></li>
+                        <li><a href="traiteur.html" class="text-gray-400 hover:text-amber-400 transition">Service Traiteur</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-400 transition">À propos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Horaires</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between">
+                            <span>Lun - Jeu</span>
+                            <span>12h - 14h30 / 19h - 22h30</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Vendredi</span>
+                            <span>12h - 14h30 / 19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Samedi</span>
+                            <span>19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-amber-400 mr-3 mt-1"></i>
+                            <span>12, Avenue xxxxxx, Gombe, kinshasa, RDC</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-amber-400 mr-3"></i>
+                            <span>+243 000000000</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-amber-400 mr-3"></i>
+                            <span>contact@resto-elegance.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 Resto Élégance. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Script spécifique à la page traiteur
+        document.addEventListener('DOMContentLoaded', function() {
+            // Gestion des boutons de sélection de formule
+            const formulaButtons = document.querySelectorAll('.bg-gray-200, .bg-white');
+            formulaButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Afficher un message de confirmation
+                    const formulaName = this.closest('.bg-gray-50, .bg-gradient-to-r').querySelector('h3').textContent;
+                    alert(`Vous avez sélectionné la ${formulaName}. Notre équipe vous contactera pour finaliser les détails.`);
+                    
+                    // Faire défiler jusqu'au formulaire
+                    document.getElementById('catering-form').scrollIntoView({ behavior: 'smooth' });
+                });
+            });
+            
+            // Gestion du formulaire de demande de devis traiteur
+            const cateringForm = document.getElementById('catering-request-form');
+            if (cateringForm) {
+                cateringForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Récupérer les données du formulaire
+                    const formData = new FormData(this);
+                    const data = Object.fromEntries(formData);
+                    
+                    // Simuler l'envoi
+                    console.log('Demande de devis traiteur soumise:', data);
+                    
+                    // Afficher un message de confirmation
+                    const successMessage = document.createElement('div');
+                    successMessage.className = 'bg-green-800 border border-green-600 text-white px-4 py-3 rounded mt-6';
+                    successMessage.innerHTML = `
+                        <strong>Demande envoyée !</strong>
+                        <p class="text-sm mt-1">Notre équipe traiteur vous contactera dans les 24 heures avec un devis personnalisé.</p>
+                    `;
+                    
+                    // Ajouter le message après le formulaire
+                    cateringForm.parentNode.insertBefore(successMessage, cateringForm.nextSibling);
+                    
+                    // Réinitialiser le formulaire
+                    cateringForm.reset();
+                    
+                    // Supprimer le message après 5 secondes
+                    setTimeout(() => {
+                        successMessage.remove();
+                    }, 5000);
+                });
+            }
+            
+            // Initialiser la date minimale pour les événements traiteur (demain)
+            const cateringDateInput = document.getElementById('catering-date');
+            if (cateringDateInput) {
+                const today = new Date();
+                const tomorrow = new Date(today);
+                tomorrow.setDate(tomorrow.getDate() + 1);
+                
+                // Formater la date pour l'input (YYYY-MM-DD)
+                const formattedDate = tomorrow.toISOString().split('T')[0];
+                cateringDateInput.min = formattedDate;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos | Resto Élégance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-amber-900 font-serif">Resto Élégance</a>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-amber-700 font-medium transition border-b-2 border-amber-700 pb-1">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+            </div>
+            
+            <a href="contact.html#reservation" class="hidden md:block bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition shadow-md">
+                Réserver
+            </a>
+            
+            <button id="mobile-menu-button" class="md:hidden text-gray-800 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <div class="flex flex-col space-y-4 px-6 py-6">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+                <a href="contact.html#reservation" class="bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition text-center">
+                    Réserver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero À propos -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 bg-gray-900">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')] bg-cover bg-center opacity-30"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl md:text-6xl font-serif font-bold text-white mb-6">Notre Histoire</h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">Depuis 2000, nous redéfinissons l'excellence gastronomique avec passion, innovation et respect des traditions.</p>
+        </div>
+    </section>
+
+    <!-- Histoire -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Une Tradition Familiale</h2>
+                
+                <div class="space-y-8">
+                    <div class="bg-gray-50 rounded-2xl p-8 shadow-lg">
+                        <p class="text-gray-700 text-lg mb-6">
+                            Fondé en 2000 par la famille Kalala, Resto Élégance est né d'une vision simple mais ambitieuse : créer un sanctuaire gastronomique où la tradition culinaire congolais rencontre l'innovation contemporaine.
+                        </p>
+                        <p class="text-gray-700 text-lg">
+                            Installé dans un hôtel particulier du 12em avenue Gombe de Kinshasa, notre restaurant a rapidement gagné ses lettres de noblesse grâce à son approche rigoureuse des produits de saison et son service attentif. En 2005, sous la direction du chef Julien Mwanda, Resto Élégance obtient sa première étoile Michelin, distinction renouvelée chaque année depuis.
+                        </p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="bg-amber-50 rounded-2xl p-8">
+                            <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Notre Mission</h3>
+                            <p class="text-gray-700">
+                                Offrir une expérience gastronomique complète qui éveille les sens, crée des souvenirs durables et honore les producteurs locaux qui travaillent avec passion.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-gray-900 text-white rounded-2xl p-8">
+                            <h3 class="text-2xl font-serif font-bold mb-4">Notre Vision</h3>
+                            <p>
+                                Devenir la référence incontournable de la gastronomie congolaise en perpétuant l'excellence tout en innovant pour les générations futures.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipe -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Notre Équipe</h2>
+            
+            <div class="grid md:grid-cols-3 gap-10 max-w-6xl mx-auto">
+                <!-- Chef -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                             alt="Chef Julien Moreau" class="w-full h-full object-cover zoom-hover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-2">Elie Mwanda</h3>
+                        <p class="text-amber-700 font-medium mb-4">Chef Étoilé & Propriétaire</p>
+                        <p class="text-gray-700 mb-6">
+                            Formé auprès des plus grands chefs français, Julien a repris les rênes de l'établissement familial en 2003. Sa cuisine inventive mais respectueuse des produits lui a valu une étoile Michelin en 2005.
+                        </p>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-award text-amber-600 mr-2"></i>
+                            <span>Étoile Michelin 2005-présent</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Directrice de salle -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=768&q=80" 
+                             alt="Sophie Martin" class="w-full h-full object-cover zoom-hover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-2">Nkulu Nzanga</h3>
+                        <p class="text-amber-700 font-medium mb-4">Directrice de Salle</p>
+                        <p class="text-gray-700 mb-6">
+                            Avec plus de 15 ans d'expérience dans l'hôtellerie de luxe, Sophie assure un service impeccable et une expérience client exceptionnelle à chaque visite.
+                        </p>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-graduation-cap text-amber-600 mr-2"></i>
+                            <span>Diplômée de l'École Hôtelière de Lausanne</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sommelier -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                             alt="Thomas Lefevre" class="w-full h-full object-cover zoom-hover">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-2">Jean Pierre</h3>
+                        <p class="text-amber-700 font-medium mb-4">Chef Sommelier</p>
+                        <p class="text-gray-700 mb-6">
+                            Meilleur Ouvrier du Congo 2018, Thomas a construit une carte des vins de plus de 800 références, reconnue comme l'une des plus belles sélections de kinshasa.
+                        </p>
+                        <div class="flex items-center text-gray-600">
+                            <i class="fas fa-medal text-amber-600 mr-2"></i>
+                            <span>Meilleur Ouvrier du Congo 2018</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophie -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Notre Philosophie</h2>
+                
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div>
+                        <div class="bg-amber-50 rounded-2xl p-8 h-full">
+                            <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                                <i class="fas fa-leaf text-amber-700 text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Produits Locaux & Durables</h3>
+                            <p class="text-gray-700">
+                                Nous travaillons exclusivement avec des producteurs locaux et des artisans passionnés. Chaque ingrédient est sélectionné pour sa qualité, sa fraîcheur et son histoire. Nous privilégions les circuits courts et les pratiques agricoles durables.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="bg-gray-50 rounded-2xl p-8 h-full">
+                            <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-6">
+                                <i class="fas fa-heart text-gray-700 text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Cuisine Créative & Authentique</h3>
+                            <p class="text-gray-700">
+                                Notre cuisine honore les traditions françaises tout en intégrant des techniques contemporaines. Chaque plat raconte une histoire, équilibre les saveurs et crée une harmonie entre l'innovation et l'authenticité.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="bg-gray-50 rounded-2xl p-8 h-full">
+                            <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-6">
+                                <i class="fas fa-users text-gray-700 text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Service Personnalisé</h3>
+                            <p class="text-gray-700">
+                                Chaque client est unique. Notre équipe s'engage à offrir une expérience sur mesure, en anticipant les besoins et en créant des moments mémorables. L'excellence du service est au cœur de notre ADN.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <div class="bg-amber-50 rounded-2xl p-8 h-full">
+                            <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                                <i class="fas fa-recycle text-amber-700 text-2xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Engagement Environnemental</h3>
+                            <p class="text-gray-700">
+                                Nous réduisons notre impact environnemental grâce à une gestion rigoureuse des déchets, l'utilisation d'énergies renouvelables et le soutien aux initiatives écologiques locales. Notre objectif : une gastronomie responsable.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Récompenses -->
+    <section class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold mb-12 text-center">Récompenses & Reconnaissances</h2>
+            
+            <div class="grid md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                <!-- Récompense 1 -->
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-star text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Étoile Michelin</h3>
+                    <p class="text-gray-300">2005 - Présent</p>
+                    <p class="text-gray-400 text-sm mt-2">Reconnaissance de l'excellence culinaire</p>
+                </div>
+                
+                <!-- Récompense 2 -->
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-trophy text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Gault & Millau</h3>
+                    <p class="text-gray-300">18/20 - 2023</p>
+                    <p class="text-gray-400 text-sm mt-2">Meilleur restaurant de l'année</p>
+                </div>
+                
+                <!-- Récompense 3 -->
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-award text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Wine Spectator</h3>
+                    <p class="text-gray-300">Award of Excellence</p>
+                    <p class="text-gray-400 text-sm mt-2">Meilleure carte des vins 2022</p>
+                </div>
+                
+                <!-- Récompense 4 -->
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-medal text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Sustainable Restaurant</h3>
+                    <p class="text-gray-300">3 étoiles - 2023</p>
+                    <p class="text-gray-400 text-sm mt-2">Pratiques durables exemplaires</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partenaires -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Nos Partenaires</h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <p class="text-gray-700 text-lg text-center mb-12">
+                    Nous travaillons avec des producteurs et artisans passionnés qui partagent notre engagement pour la qualité et la durabilité.
+                </p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <!-- Partenaire 1 -->
+                    <div class="bg-gray-50 rounded-xl p-6 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-cheese text-amber-700 text-4xl mb-4"></i>
+                            <p class="font-medium text-gray-900">Fromagerie Dupont</p>
+                            <p class="text-gray-600 text-sm">Normandie</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Partenaire 2 -->
+                    <div class="bg-gray-50 rounded-xl p-6 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-wine-bottle text-amber-700 text-4xl mb-4"></i>
+                            <p class="font-medium text-gray-900">Domaine de la Romance</p>
+                            <p class="text-gray-600 text-sm">Bourgogne</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Partenaire 3 -->
+                    <div class="bg-gray-50 rounded-xl p-6 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-seedling text-amber-700 text-4xl mb-4"></i>
+                            <p class="font-medium text-gray-900">Ferme Bio des Vallées</p>
+                            <p class="text-gray-600 text-sm">Île-de-France</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Partenaire 4 -->
+                    <div class="bg-gray-50 rounded-xl p-6 flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-fish text-amber-700 text-4xl mb-4"></i>
+                            <p class="font-medium text-gray-900">Poissonnerie Bretonne</p>
+                            <p class="text-gray-600 text-sm">Bretagne</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-gradient-to-r from-amber-700 to-amber-800">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center text-white">
+                <h2 class="text-4xl font-serif font-bold mb-6">Découvrez l'Expérience Resto Élégance</h2>
+                <p class="text-xl mb-10 max-w-2xl mx-auto">
+                    Réservez votre table et laissez-nous vous faire vivre un moment culinaire exceptionnel.
+                </p>
+                <a href="contact.html#reservation" class="inline-block bg-white text-amber-800 px-8 py-4 rounded-full hover:bg-gray-100 transition text-lg font-medium shadow-lg">
+                    Réserver maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6">Resto Élégance</h3>
+                    <p class="text-gray-400 mb-6">
+                        L'excellence gastronomique au cœur de Kinshasa depuis 2000.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Liens Rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-400 transition">Accueil</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-amber-400 transition">Menu</a></li>
+                        <li><a href="evenements.html" class="text-gray-400 hover:text-amber-400 transition">Événements</a></li>
+                        <li><a href="traiteur.html" class="text-gray-400 hover:text-amber-400 transition">Service Traiteur</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-400 transition">À propos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Horaires</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between">
+                            <span>Lun - Jeu</span>
+                            <span>12h - 14h30 / 19h - 22h30</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Vendredi</span>
+                            <span>12h - 14h30 / 19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Samedi</span>
+                            <span>19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-amber-400 mr-3 mt-1"></i>
+                            <span>12, Avenue xxxxxx, Gombe, kinshasa, RDC</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-amber-400 mr-3"></i>
+                            <span>+243 000000000</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-amber-400 mr-3"></i>
+                            <span>contact@resto-elegance.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 Resto Élégance. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

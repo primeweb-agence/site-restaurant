@@ -1,0 +1,891 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Resto Élégance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-amber-900 font-serif">Resto Élégance</a>
+            
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-amber-700 font-medium transition border-b-2 border-amber-700 pb-1">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+            </div>
+            
+            <a href="contact.html#reservation" class="hidden md:block bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition shadow-md">
+                Réserver
+            </a>
+            
+            <button id="mobile-menu-button" class="md:hidden text-gray-800 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <div class="flex flex-col space-y-4 px-6 py-6">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+                <a href="contact.html#reservation" class="bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition text-center">
+                    Réserver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Menu -->
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-28 bg-gray-900">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80')] bg-cover bg-center opacity-30"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h1 class="text-5xl md:text-6xl font-serif font-bold text-white mb-6">Notre Carte</h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">Découvrez notre menu saisonnier créé par notre chef étoilé Julien Moreau avec des produits frais et locaux.</p>
+        </div>
+    </section>
+
+        <!-- Navigation des catégories -->
+    <section class="py-4 md:py-8 bg-white border-b sticky top-0 z-40 shadow-sm">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex flex-wrap justify-center gap-2 md:gap-4 overflow-x-auto py-2 md:py-0">
+                <button class="menu-category-btn active px-4 md:px-6 py-2 md:py-3 rounded-full font-medium transition-all flex items-center whitespace-nowrap" data-category="entrees">
+                    <i class="fas fa-leaf text-xs md:text-base mr-1 md:mr-2"></i>
+                    <span class="text-sm md:text-base">Entrées</span>
+                </button>
+                <button class="menu-category-btn px-4 md:px-6 py-2 md:py-3 rounded-full font-medium transition-all flex items-center whitespace-nowrap" data-category="plats">
+                    <i class="fas fa-utensils text-xs md:text-base mr-1 md:mr-2"></i>
+                    <span class="text-sm md:text-base">Plats</span>
+                </button>
+                <button class="menu-category-btn px-4 md:px-6 py-2 md:py-3 rounded-full font-medium transition-all flex items-center whitespace-nowrap" data-category="desserts">
+                    <i class="fas fa-ice-cream text-xs md:text-base mr-1 md:mr-2"></i>
+                    <span class="text-sm md:text-base">Desserts</span>
+                </button>
+                <button class="menu-category-btn px-4 md:px-6 py-2 md:py-3 rounded-full font-medium transition-all flex items-center whitespace-nowrap" data-category="boissons">
+                    <i class="fas fa-glass-cheers text-xs md:text-base mr-1 md:mr-2"></i>
+                    <span class="text-sm md:text-base">Boissons</span>
+                </button>
+                <button class="menu-category-btn px-4 md:px-6 py-2 md:py-3 rounded-full font-medium transition-all flex items-center whitespace-nowrap" data-category="signatures">
+                    <i class="fas fa-crown text-xs md:text-base mr-1 md:mr-2"></i>
+                    <span class="text-sm md:text-base">Spécialités</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            
+            <!-- Section Entrées (active par défaut) -->
+            <div id="entrees" class="menu-category active">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Nos Entrées</h2>
+                    <p class="text-gray-700 max-w-2xl mx-auto">Commencez votre expérience culinaire avec nos entrées raffinées préparées avec des produits frais du marché.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <!-- Entrée 1 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80" 
+                                 alt="Salade de homard" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Salade de Homard</h3>
+                                <span class="text-amber-700 font-bold text-xl">€34</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Homard frais, avocat, mangue et vinaigrette au citron vert, accompagné de blinis croustillants.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Fruits de mer</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Entrée 2 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                 alt="Tartare de saumon" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Tartare de Saumon</h3>
+                                <span class="text-amber-700 font-bold text-xl">€28</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Saumon frais coupé au couteau, avocat, citron vert et aneth, servi avec des blinis maison.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Poisson</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Option végétarienne</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Entrée 3 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                 alt="Foie gras maison" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Foie Gras Maison</h3>
+                                <span class="text-amber-700 font-bold text-xl">€32</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Foie gras de canard préparé maison, confiture d'oignons rouges et toast brioché.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Terroir</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten disponible</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Entrée 4 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                 alt="Velouté de champignons" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Velouté de Champignons</h3>
+                                <span class="text-amber-700 font-bold text-xl">€26</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Cèpes, girolles et truffes d'été, crème fraîche et huile de noisette.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Végétarien</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Entrée 5 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                 alt="Burrata et tomates" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Burrata et Tomates</h3>
+                                <span class="text-amber-700 font-bold text-xl">€24</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Burrata crémeuse, tomates anciennes, basilic frais et huile d'olive extra vierge.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Végétarien</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Entrée 6 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1607532941433-304659e8198a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1078&q=80" 
+                                 alt="Carpaccio de bœuf" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Carpaccio de Bœuf</h3>
+                                <span class="text-amber-700 font-bold text-xl">€30</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Bœuf wagyu finement tranché, copeaux de parmesan, roquette et huile de truffe.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Viande</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section Plats Principaux (cachée par défaut) -->
+            <div id="plats" class="menu-category hidden">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Plats Principaux</h2>
+                    <p class="text-gray-700 max-w-2xl mx-auto">Nos plats signatures préparés avec des ingrédients de première qualité.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <!-- Plat 1 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1065&q=80" 
+                                 alt="Filet de boeuf en croûte" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Filet de Bœuf en Croûte</h3>
+                                <span class="text-amber-700 font-bold text-xl">€58</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Filet de bœuf wagyu en croûte de truffe noire, purée de céleri et jus réduit au vin rouge.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Viande</span>
+                                <span class="bg-red-100 text-red-800 text-xs font-medium px-3 py-1 rounded-full">Spécialité du chef</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Plat 2 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                 alt="Risotto aux fruits de mer" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Risotto aux Fruits de Mer</h3>
+                                <span class="text-amber-700 font-bold text-xl">€46</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Riz carnaroli, crevettes, Saint-Jacques, safran et parmesan.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Fruits de mer</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Option végétarienne</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Plat 3 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                 alt="Canard laqué" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Canard Laqué</h3>
+                                <span class="text-amber-700 font-bold text-xl">€52</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Magret de canard laqué au miel et cinq épices, légumes glacés et purée de patate douce.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Volaille</span>
+                                <span class="bg-red-100 text-red-800 text-xs font-medium px-3 py-1 rounded-full">Spécialité</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Plat 4 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1160&q=80" 
+                                 alt="Bar de ligne rôti" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Bar de Ligne Rôti</h3>
+                                <span class="text-amber-700 font-bold text-xl">€48</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Bar entier rôti au four, légumes de saison et émulsion au citron yuzu.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Poisson</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Plat 5 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1032&q=80" 
+                                 alt="Pavé de saumon" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Pavé de Saumon</h3>
+                                <span class="text-amber-700 font-bold text-xl">€42</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Saumon sauvage d'Écosse, risotto aux asperges et beurre blanc au citron.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Poisson</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Option végétarienne</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Plat 6 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                 alt="Ravioles de homard" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Ravioles de Homard</h3>
+                                <span class="text-amber-700 font-bold text-xl">€56</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Ravioles fraîches farcies au homard, sauce bisque et ciboulette.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Fruits de mer</span>
+                                <span class="bg-red-100 text-red-800 text-xs font-medium px-3 py-1 rounded-full">Signature</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section Desserts (cachée par défaut) -->
+            <div id="desserts" class="menu-category hidden">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Desserts</h2>
+                    <p class="text-gray-700 max-w-2xl mx-auto">Terminez votre repas en douceur avec nos créations sucrées.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                    <!-- Dessert 1 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                                 alt="Soufflé au chocolat" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Soufflé au Chocolat</h3>
+                                <span class="text-amber-700 font-bold text-xl">€18</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Soufflé au chocolat noir 70% servi avec une glace à la vanille de Madagascar.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Chocolat</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Option sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 2 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1065&q=80" 
+                                 alt="Tarte fine aux pommes" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Tarte Fine aux Pommes</h3>
+                                <span class="text-amber-700 font-bold text-xl">€16</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Tarte fine aux pommes caramélisées, glace à la cannelle et coulis de caramel salé.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Fruit</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Végétalien</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 3 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                                 alt="Crème brûlée à la vanille" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Crème Brûlée à la Vanille</h3>
+                                <span class="text-amber-700 font-bold text-xl">€14</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Crème onctueuse à la vanille de Tahiti et sa fine couche de caramel croustillant.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Classique</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 4 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1559620192-032c64bc86af?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" 
+                                 alt="Assiette de fromages affinés" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Assiette de Fromages Affinés</h3>
+                                <span class="text-amber-700 font-bold text-xl">€22</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Sélection de 5 fromages d'affineurs français, confiture de figues et noix.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Fromage</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Sans gluten</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 5 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80" 
+                                 alt="Mille-feuille à la framboise" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Mille-feuille à la Framboise</h3>
+                                <span class="text-amber-700 font-bold text-xl">€17</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Feuilletage croustillant, crème pâtissière et framboises fraîches.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Pâtisserie</span>
+                                <span class="bg-green-100 text-green-800 text-xs font-medium px-3 py-1 rounded-full">Option végétarienne</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert 6 -->
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 menu-card">
+                        <div class="h-56 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1535141192574-5d4897c12636?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80" 
+                                 alt="Profiteroles au chocolat" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start mb-3">
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Profiteroles au Chocolat</h3>
+                                <span class="text-amber-700 font-bold text-xl">€19</span>
+                            </div>
+                            <p class="text-gray-700 mb-6">Choux garnis de glace vanille et nappés de sauce chocolat chaud.</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-amber-100 text-amber-800 text-xs font-medium px-3 py-1 rounded-full">Chocolat</span>
+                                <span class="bg-red-100 text-red-800 text-xs font-medium px-3 py-1 rounded-full">Spécialité</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section Boissons (cachée par défaut) -->
+            <div id="boissons" class="menu-category hidden">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Nos Boissons</h2>
+                    <p class="text-gray-700 max-w-2xl mx-auto">Une sélection de boissons raffinées pour accompagner votre repas.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                    <!-- Sous-catégorie Vins -->
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-6 border-b pb-3">Vins & Champagnes</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Vin 1 -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Nederburg</h4>
+                                    <span class="text-amber-700 font-bold">€280</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Grand cru classé de Margaux, complexe et élégant avec des notes de fruits noirs et d'épices.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-wine-glass-alt text-amber-600 mr-2"></i>
+                                    <span>Rouge - Bordeaux</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Vin 2 -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Vin chilien</h4>
+                                    <span class="text-amber-700 font-bold">€190</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Grand cru blanc de Bourgogne, minéralité et complexité exceptionnelles.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-wine-glass-alt text-amber-600 mr-2"></i>
+                                    <span>Blanc - Bourgogne</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Champagne -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Moët & Chandon</h4>
+                                    <span class="text-amber-700 font-bold">€220</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Prestige cuvée, bulles fines et aromes complexes de fruits blancs et brioche.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-glass-cheers text-amber-600 mr-2"></i>
+                                    <span>Champagne</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Vin 3 -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Veuve Clicquot</h4>
+                                    <span class="text-amber-700 font-bold">€350</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Liquoreux exceptionnel, notes d'abricot, miel et fruits confits.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-wine-glass-alt text-amber-600 mr-2"></i>
+                                    <span>Liquoreux - Sauternes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Sous-catégorie Cocktails & Softs -->
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-6 border-b pb-3">Cocktails & Soft Drinks</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Cocktail 1 -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Mojito</h4>
+                                    <span class="text-amber-700 font-bold">€18</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Gin, champagne, citron et sucre. Classique français rafraîchissant.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-cocktail text-amber-600 mr-2"></i>
+                                    <span>Cocktail Signature</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Cocktail 2 -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Whisky Cola</h4>
+                                    <span class="text-amber-700 font-bold">€16</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Rhum blanc, menthe fraîche, citron vert et soda. Notre version raffinée.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-cocktail text-amber-600 mr-2"></i>
+                                    <span>Cocktail Classique</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Cocktail 3 -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Gin Tonic</h4>
+                                    <span class="text-amber-700 font-bold">€14</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Prosecco, Aperol, soda et orange. L'apéritif italien réinventé.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-cocktail text-amber-600 mr-2"></i>
+                                    <span>Apéritif</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Softs -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Jus de Fruits Frais</h4>
+                                    <span class="text-amber-700 font-bold">€8</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Pressés à la minute : orange, pamplemousse, ananas ou mélange du jour.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-glass-whiskey text-amber-600 mr-2"></i>
+                                    <span>Soft Drink</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Eaux -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Eaux Minérales & Gazeuses</h4>
+                                    <span class="text-amber-700 font-bold">€6-€12</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Evian, Badoit, Perrier, San Pellegrino et eau du robinet filtrée.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-wine-bottle text-amber-600 mr-2"></i>
+                                    <span>Eaux</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Café & Thé -->
+                            <div class="bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300">
+                                <div class="flex justify-between items-start mb-3">
+                                    <h4 class="text-xl font-bold text-gray-900">Café & Thé Sélection</h4>
+                                    <span class="text-amber-700 font-bold">€5-€8</span>
+                                </div>
+                                <p class="text-gray-700 mb-4">Expresso, cappuccino, thé Mariage Frères et infusions maison.</p>
+                                <div class="flex items-center text-sm text-gray-600">
+                                    <i class="fas fa-coffee text-amber-600 mr-2"></i>
+                                    <span>Chauds</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section Spécialités (cachée par défaut) -->
+            <div id="signatures" class="menu-category hidden">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Spécialités du Chef</h2>
+                    <p class="text-gray-700 max-w-2xl mx-auto">Les créations exclusives de notre chef étoilé Julien Moreau.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                    <!-- Spécialité 1 -->
+                    <div class="bg-gradient-to-r from-amber-50 to-white rounded-2xl p-8 shadow-lg border border-amber-200">
+                        <div class="flex items-start mb-6">
+                            <div class="w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-2xl mr-6">
+                                JM
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-serif font-bold text-gray-900">Menu Dégustation "Émotions"</h3>
+                                <p class="text-amber-700 font-medium">7 plats + accord mets-vins</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-6">
+                            Un voyage culinaire à travers les saisons. Le chef vous propose sa sélection du moment, mettant à l'honneur les meilleurs produits de nos producteurs partenaires.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="text-3xl font-bold text-gray-900">€145</div>
+                            <div class="text-gray-600">par personne</div>
+                        </div>
+                        <div class="mt-6">
+                            <a href="contact.html#reservation" class="inline-block bg-amber-700 text-white px-6 py-3 rounded-full hover:bg-amber-800 transition font-medium">
+                                Réserver le menu dégustation
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Spécialité 2 -->
+                    <div class="bg-gradient-to-r from-gray-900 to-gray-800 rounded-2xl p-8 shadow-lg text-white">
+                        <h3 class="text-2xl font-serif font-bold mb-4">Le Plat du Marché</h3>
+                        <p class="text-gray-300 mb-6">
+                            Chaque jour, notre chef crée un plat unique à partir des découvertes du marché du jour. Une surprise culinaire qui change quotidiennement.
+                        </p>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="text-2xl font-bold">€55-€75</div>
+                            <div class="text-amber-300">Prix variable selon les produits</div>
+                        </div>
+                        <div class="bg-gray-800 rounded-lg p-4">
+                            <p class="text-sm text-gray-300">
+                                <i class="fas fa-info-circle mr-2"></i>
+                                Disponible uniquement le midi et limité à 20 portions par jour.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Note du chef -->
+                <div class="max-w-4xl mx-auto mt-12">
+                    <div class="bg-white rounded-2xl p-8 shadow-lg border border-amber-200">
+                        <div class="flex items-center mb-6">
+                            <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-chef-hat text-amber-700 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-900">Note du Chef Julien Moreau</h4>
+                                <p class="text-gray-600">"Chaque plat est une histoire que je raconte avec des produits exceptionnels."</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-700">
+                            Notre philosophie repose sur le respect absolu des produits. Nous travaillons avec des producteurs passionnés qui partagent notre engagement pour la qualité et la durabilité. Chaque assiette est pensée pour mettre en valeur la saveur naturelle des ingrédients, avec une technique précise et une touche de créativité.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Dégustation -->
+    <section class="py-20 bg-gradient-to-r from-amber-800 to-amber-900">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto text-white text-center">
+                <h2 class="text-4xl font-serif font-bold mb-6">Expérience Dégustation Complète</h2>
+                <p class="text-xl mb-10 max-w-3xl mx-auto">
+                    Laissez-vous guider par notre chef pour un voyage culinaire inoubliable à travers 7 créations exclusives, chacune accompagnée de son accord mets-vins.
+                </p>
+                
+                <div class="grid md:grid-cols-3 gap-8 mb-12">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8">
+                        <div class="text-4xl font-bold mb-4">7 Plats</div>
+                        <p>Une progression harmonieuse des saveurs, du plus léger au plus intense.</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8">
+                        <div class="text-4xl font-bold mb-4">5 Accords</div>
+                        <p>Sélection de vins rares soigneusement choisis pour sublimer chaque plat.</p>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8">
+                        <div class="text-4xl font-bold mb-4">2h30</div>
+                        <p>Un moment privilégié pour savourer chaque bouchée dans une ambiance intimiste.</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                    <div class="text-5xl font-bold">€145</div>
+                    <div class="text-lg">par personne (accord mets-vins inclus)</div>
+                </div>
+                
+                <a href="contact.html#reservation" class="inline-block mt-10 bg-white text-amber-800 px-10 py-4 rounded-full hover:bg-gray-100 transition text-lg font-medium shadow-lg">
+                    Réserver le menu dégustation
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6">Resto Élégance</h3>
+                    <p class="text-gray-400 mb-6">
+                        L'excellence gastronomique au cœur de Paris depuis 1995.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Liens Rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-400 transition">Accueil</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-amber-400 transition">Menu</a></li>
+                        <li><a href="evenements.html" class="text-gray-400 hover:text-amber-400 transition">Événements</a></li>
+                        <li><a href="traiteur.html" class="text-gray-400 hover:text-amber-400 transition">Service Traiteur</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-400 transition">À propos</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Horaires</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between">
+                            <span>Lun - Jeu</span>
+                            <span>12h - 14h30 / 19h - 22h30</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Vendredi</span>
+                            <span>12h - 14h30 / 19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Samedi</span>
+                            <span>19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-amber-400 mr-3 mt-1"></i>
+                            <span>12, Avenue xxxxxx, Gombe, kinshasa, RDC</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-amber-400 mr-3"></i>
+                            <span>+243 000000000</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-amber-400 mr-3"></i>
+                            <span>contact@resto-elegance.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 Resto Élégance. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Script spécifique à la page menu
+        document.addEventListener('DOMContentLoaded', function() {
+            // Navigation entre les catégories
+            const categoryButtons = document.querySelectorAll('.menu-category-btn');
+            const categories = document.querySelectorAll('.menu-category');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Retirer la classe active de tous les boutons
+                    categoryButtons.forEach(btn => {
+                        btn.classList.remove('active', 'bg-amber-700', 'text-white');
+                        btn.classList.add('bg-gray-100', 'text-gray-800');
+                    });
+                    
+                    // Ajouter la classe active au bouton cliqué
+                    this.classList.remove('bg-gray-100', 'text-gray-800');
+                    this.classList.add('active', 'bg-amber-700', 'text-white');
+                    
+                    // Masquer toutes les catégories
+                    categories.forEach(category => {
+                        category.classList.add('hidden');
+                        category.classList.remove('active');
+                    });
+                    
+                    // Afficher la catégorie correspondante
+                    const categoryId = this.getAttribute('data-category');
+                    const targetCategory = document.getElementById(categoryId);
+                    if (targetCategory) {
+                        targetCategory.classList.remove('hidden');
+                        targetCategory.classList.add('active');
+                        
+                        // Animation de fondu
+                        targetCategory.style.opacity = '0';
+                        setTimeout(() => {
+                            targetCategory.style.opacity = '1';
+                        }, 10);
+                        
+                        // Scroll vers le haut de la catégorie
+                        window.scrollTo({
+                            top: targetCategory.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Animation des cartes au scroll
+            const menuCards = document.querySelectorAll('.menu-card');
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            menuCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+            
+            // Effet de zoom sur les images au survol
+            const menuImages = document.querySelectorAll('.menu-card img');
+            menuImages.forEach(img => {
+                img.parentElement.addEventListener('mouseenter', () => {
+                    img.style.transform = 'scale(1.1)';
+                });
+                
+                img.parentElement.addEventListener('mouseleave', () => {
+                    img.style.transform = 'scale(1)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

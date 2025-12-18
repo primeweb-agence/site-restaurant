@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resto Élégance | Restaurant Premium Kinshasa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-sm z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-amber-900 font-serif">Resto Élégance</a>
+            
+            <!-- Menu desktop -->
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+            </div>
+            
+            <!-- Bouton réservation -->
+            <a href="contact.html#reservation" class="hidden md:block bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition shadow-md">
+                Réserver
+            </a>
+            
+            <!-- Menu mobile -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-800 text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Menu mobile déroulant -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <div class="flex flex-col space-y-4 px-6 py-6">
+                <a href="index.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Accueil</a>
+                <a href="menu.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Menu</a>
+                <a href="evenements.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Événements</a>
+                <a href="traiteur.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Traiteur</a>
+                <a href="about.html" class="text-gray-800 hover:text-amber-700 font-medium transition">À propos</a>
+                <a href="contact.html" class="text-gray-800 hover:text-amber-700 font-medium transition">Contact</a>
+                <a href="contact.html#reservation" class="bg-amber-700 text-white px-6 py-2 rounded-full hover:bg-amber-800 transition text-center">
+                    Réserver
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-black/50"></div>
+        
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6">L'Art de la Cuisine Congolaise</h1>
+            <p class="text-xl md:text-2xl mb-10 font-light">Découvrez une expérience culinaire unique alliant tradition et innovation au cœur de Kinshasa.</p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <a href="menu.html" class="bg-amber-700 text-white px-8 py-4 rounded-full hover:bg-amber-800 transition text-lg font-medium shadow-lg">
+                    Découvrir le Menu
+                </a>
+                <a href="contact.html#reservation" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full hover:bg-white/10 transition text-lg font-medium">
+                    Réserver une Table
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2">
+            <a href="#about" class="text-white animate-bounce">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Section À propos (résumé) -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0 md:pr-12">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-6">Une Tradition d'Excellence</h2>
+                    <p class="text-gray-700 mb-6 text-lg">
+                        Fondé en 1995, Resto Élégance est devenu une référence de la gastronomie Congolaise à Kinshasa. Notre chef étoilé, Paul Kazadi, réinvente les classiques avec une touche contemporaine, utilisant uniquement des produits frais et locaux.
+                    </p>
+                    <p class="text-gray-700 mb-8 text-lg">
+                        Nous proposons également des services d'événementiel et de traiteur pour toutes vos occasions spéciales, des mariages aux réceptions d'entreprise.
+                    </p>
+                    <a href="about.html" class="inline-block text-amber-700 font-medium hover:text-amber-800 transition border-b-2 border-amber-700 pb-1">
+                        En savoir plus sur notre histoire <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Intérieur du restaurant" class="w-full h-64 object-cover transform hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="overflow-hidden rounded-lg shadow-lg mt-8">
+                        <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Notre chef" class="w-full h-64 object-cover transform hover:scale-110 transition duration-700">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Nos Services</h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">Découvrez nos trois pôles d'excellence pour toutes vos expériences culinaires</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Service 1 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Restauration" class="w-full h-full object-cover transform hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-utensils text-amber-700 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Restauration</h3>
+                        <p class="text-gray-700 mb-6">Une expérience gastronomique unique dans un cadre élégant et raffiné. Notre menu change au rythme des saisons pour vous offrir le meilleur des produits frais.</p>
+                        <a href="menu.html" class="text-amber-700 font-medium hover:text-amber-800 transition">
+                            Voir le menu <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" 
+                             alt="Événementiel" class="w-full h-full object-cover transform hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-glass-cheers text-amber-700 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Événementiel</h3>
+                        <p class="text-gray-700 mb-6">Organisez vos événements dans nos salles privatisables. Mariages, séminaires, anniversaires : nous créons des moments inoubliables sur mesure.</p>
+                        <a href="evenements.html" class="text-amber-700 font-medium hover:text-amber-800 transition">
+                            Organiser un événement <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition duration-300">
+                    <div class="h-56 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Traiteur" class="w-full h-full object-cover transform hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-box text-amber-700 text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-gray-900 mb-4">Service Traiteur</h3>
+                        <p class="text-gray-700 mb-6">Notre service traiteur apporte l'excellence de notre cuisine directement chez vous. Réceptions, déjeuners d'affaires ou dîners privés.</p>
+                        <a href="traiteur.html" class="text-amber-700 font-medium hover:text-amber-800 transition">
+                            Découvrir nos offres <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Carte du chef -->
+    <section class="py-20 bg-gradient-to-r from-amber-50 to-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <div class="relative">
+                        <div class="w-full h-96 overflow-hidden rounded-2xl shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1065&q=80" 
+                                 alt="Plat signature" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl max-w-xs">
+                            <p class="text-amber-700 font-bold text-lg">Plat signature du chef</p>
+                            <p class="text-gray-700">Filet de boeuf en croûte avec truffe noire</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 md:pl-16">
+                    <h2 class="text-4xl font-serif font-bold text-gray-900 mb-6">Notre Spécialité</h2>
+                    <p class="text-gray-700 mb-6 text-lg">
+                        Chaque semaine, notre chef étoilé Julien Moreau crée une nouvelle spécialité mettant à l'honneur un produit de saison. Cette semaine, découvrez notre filet de boeuf en croûte avec truffe noire, accompagné de légumes de notre potager.
+                    </p>
+                    <p class="text-gray-700 mb-8 text-lg">
+                        Notre philosophie : respecter les produits, révéler leurs saveurs et créer une harmonie parfaite dans chaque assiette.
+                    </p>
+                    <a href="menu.html" class="inline-flex items-center bg-amber-700 text-white px-8 py-4 rounded-full hover:bg-amber-800 transition text-lg font-medium shadow-md">
+                        <span>Voir toute la carte</span>
+                        <i class="fas fa-arrow-right ml-3"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Section Food Gallery -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold text-gray-900 mb-4">Notre Galerie Culinaire</h2>
+                <p class="text-gray-700 text-lg max-w-2xl mx-auto">Découvrez l'art de la présentation dans chaque assiette créée par notre chef étoilé</p>
+            </div>
+            
+            <!-- Gallery Navigation -->
+            <div class="flex flex-wrap justify-center gap-4 mb-10">
+                <button class="gallery-filter active px-6 py-2 rounded-full font-medium transition-all" data-filter="all">
+                    Tous
+                </button>
+                <button class="gallery-filter px-6 py-2 rounded-full font-medium transition-all" data-filter="entrees">
+                    Entrées
+                </button>
+                <button class="gallery-filter px-6 py-2 rounded-full font-medium transition-all" data-filter="plats">
+                    Plats Principaux
+                </button>
+                <button class="gallery-filter px-6 py-2 rounded-full font-medium transition-all" data-filter="desserts">
+                    Desserts
+                </button>
+                <button class="gallery-filter px-6 py-2 rounded-full font-medium transition-all" data-filter="signatures">
+                    Spécialités
+                </button>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <!-- Item 1 - Entrée -->
+                <div class="gallery-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500" data-category="entrees">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80" 
+                             alt="Salade de homard" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end">
+                        <div class="p-6 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <h3 class="text-xl font-bold mb-2">Salade de Homard</h3>
+                            <p class="text-sm opacity-90">Homard frais, avocat, mangue et vinaigrette au citron vert</p>
+                            <div class="flex items-center mt-3">
+                                <span class="text-amber-300 font-medium">Entrée</span>
+                                <span class="mx-2">•</span>
+                                <span class="text-sm">€34</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute top-4 right-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                        Entrée
+                    </div>
+                </div>
+                
+                <!-- Item 2 - Plat Principal -->
+                <div class="gallery-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500" data-category="plats">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1065&q=80" 
+                             alt="Filet de boeuf en croûte" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end">
+                        <div class="p-6 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <h3 class="text-xl font-bold mb-2">Filet de Boeuf en Croûte</h3>
+                            <p class="text-sm opacity-90">Wagyu, truffe noire, purée de céleri et jus au vin rouge</p>
+                            <div class="flex items-center mt-3">
+                                <span class="text-amber-300 font-medium">Plat Principal</span>
+                                <span class="mx-2">•</span>
+                                <span class="text-sm">€58</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute top-4 right-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                        Plat
+                    </div>
+                </div>
+                
+                <!-- Item 3 - Dessert -->
+                <div class="gallery-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500" data-category="desserts">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" 
+                             alt="Soufflé au chocolat" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end">
+                        <div class="p-6 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <h3 class="text-xl font-bold mb-2">Soufflé au Chocolat</h3>
+                            <p class="text-sm opacity-90">Chocolat noir 70%, glace à la vanille de Madagascar</p>
+                            <div class="flex items-center mt-3">
+                                <span class="text-amber-300 font-medium">Dessert</span>
+                                <span class="mx-2">•</span>
+                                <span class="text-sm">€18</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute top-4 right-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                        Dessert
+                    </div>
+                </div>
+                
+                <!-- Item 4 - Spécialité -->
+                <div class="gallery-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500" data-category="signatures">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Foie gras poêlé" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end">
+                        <div class="p-6 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <h3 class="text-xl font-bold mb-2">Foie Gras Poêlé</h3>
+                            <p class="text-sm opacity-90">Figues caramélisées et pain d'épices</p>
+                            <div class="flex items-center mt-3">
+                                <span class="text-amber-300 font-medium">Spécialité</span>
+                                <span class="mx-2">•</span>
+                                <span class="text-sm">€42</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute top-4 right-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                        Signature
+                    </div>
+                </div>
+                
+                <!-- Item 5 - Entrée -->
+                <div class="gallery-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500" data-category="entrees">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Tartare de saumon" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end">
+                        <div class="p-6 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <h3 class="text-xl font-bold mb-2">Tartare de Saumon</h3>
+                            <p class="text-sm opacity-90">Saumon coupé au couteau, avocat et aneth</p>
+                            <div class="flex items-center mt-3">
+                                <span class="text-amber-300 font-medium">Entrée</span>
+                                <span class="mx-2">•</span>
+                                <span class="text-sm">€28</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute top-4 right-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                        Entrée
+                    </div>
+                </div>
+                
+                <!-- Item 6 - Plat Principal -->
+                <div class="gallery-item group relative overflow-hidden rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500" data-category="plats">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                             alt="Risotto aux fruits de mer" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end">
+                        <div class="p-6 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <h3 class="text-xl font-bold mb-2">Risotto aux Fruits de Mer</h3>
+                            <p class="text-sm opacity-90">Crevettes, Saint-Jacques et safran</p>
+                            <div class="flex items-center mt-3">
+                                <span class="text-amber-300 font-medium">Plat Principal</span>
+                                <span class="mx-2">•</span>
+                                <span class="text-sm">€46</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute top-4 right-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full">
+                        Plat
+                    </div>
+                </div>
+            </div>
+            
+            <!-- View More Button -->
+            <div class="text-center mt-12">
+                <a href="menu.html" class="inline-flex items-center bg-transparent border-2 border-amber-700 text-amber-700 px-8 py-3 rounded-full hover:bg-amber-700 hover:text-white transition-all duration-300 text-lg font-medium group">
+                    <span>Voir toute la carte</span>
+                    <i class="fas fa-arrow-right ml-3 group-hover:translate-x-2 transition-transform duration-300"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Témoignages -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-bold mb-4">Ce Que Disent Nos Clients</h2>
+                <p class="text-gray-300 text-lg max-w-2xl mx-auto">Découvrez les expériences de nos clients satisfaits</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Témoignage 1 -->
+                <div class="bg-gray-800 rounded-2xl p-8 hover:bg-gray-750 transition">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
+                            M
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Marie-Anne Kalala</h4>
+                            <p class="text-amber-300">Mariage, Juin 2023</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "Un service traiteur exceptionnel pour notre mariage. Les invités n'ont cessé de complimenter la qualité des plats et la présentation magnifique. Merci pour ce moment parfait !"
+                    </p>
+                    <div class="flex text-amber-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Témoignage 2 -->
+                <div class="bg-gray-800 rounded-2xl p-8 hover:bg-gray-750 transition">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
+                            P
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Pierre-louis Mwanza</h4>
+                            <p class="text-amber-300">Dîner d'affaires, Mai 2023</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "La salle privative est parfaite pour les réunions d'affaires. La cuisine est raffinée, le service impeccable. Nos partenaires étaient impressionnés. Nous reviendrons !"
+                    </p>
+                    <div class="flex text-amber-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Témoignage 3 -->
+                <div class="bg-gray-800 rounded-2xl p-8 hover:bg-gray-750 transition">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-amber-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-4">
+                            S
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">jean-pierre Mbombo</h4>
+                            <p class="text-amber-300">Anniversaire, Avril 2023</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "Une soirée d'anniversaire inoubliable ! L'équipe a tout organisé à la perfection : décoration, menu personnalisé, service attentionné. Merci pour ces moments magiques !"
+                    </p>
+                    <div class="flex text-amber-400 mt-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Réservation -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-gradient-to-r from-amber-700 to-amber-800 rounded-3xl p-12 text-center text-white shadow-2xl">
+                <h2 class="text-4xl font-serif font-bold mb-6">Réservez Votre Expérience Culinaire</h2>
+                <p class="text-xl mb-10 max-w-2xl mx-auto">
+                    Que ce soit pour un dîner romantique, un événement d'entreprise ou un service traiteur, notre équipe est à votre disposition pour créer un moment inoubliable.
+                </p>
+                <div class="flex flex-col md:flex-row gap-6 justify-center">
+                    <a href="contact.html#reservation" class="bg-white text-amber-800 px-8 py-4 rounded-full hover:bg-gray-100 transition text-lg font-medium shadow-lg">
+                        Réserver une table
+                    </a>
+                    <a href="contact.html" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full hover:bg-white/10 transition text-lg font-medium">
+                        Nous contacter
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <!-- Colonne 1 -->
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6">Resto Élégance</h3>
+                    <p class="text-gray-400 mb-6">
+                        L'excellence gastronomique au cœur de Kinshasa depuis 2000. Restaurant, événementiel et service traiteur.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-amber-700 transition">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Colonne 2 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Liens Rapides</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-amber-400 transition">Accueil</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-amber-400 transition">Menu</a></li>
+                        <li><a href="evenements.html" class="text-gray-400 hover:text-amber-400 transition">Événements</a></li>
+                        <li><a href="traiteur.html" class="text-gray-400 hover:text-amber-400 transition">Service Traiteur</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-amber-400 transition">À propos</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Colonne 3 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Horaires</h4>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex justify-between">
+                            <span>Lun - Jeu</span>
+                            <span>12h - 14h30 / 19h - 22h30</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Vendredi</span>
+                            <span>12h - 14h30 / 19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Samedi</span>
+                            <span>19h - 23h</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Colonne 4 -->
+                <div>
+                    <h4 class="text-xl font-bold mb-6">Contact</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-amber-400 mr-3 mt-1"></i>
+                            <span>12, Avenue xxxxxx, Gombe, kinshasa, RDC</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-amber-400 mr-3"></i>
+                            <span>+243 000000000</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-amber-400 mr-3"></i>
+                            <span>contact@resto-elegance.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 Resto Élégance. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
